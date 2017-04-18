@@ -14,3 +14,4 @@ This is used for !weather
 
 ### [Cleverbot](https://cleverbot.io/login)
 This is used for Cleverbot
+_Enter the key as user;key_
