@@ -5,7 +5,7 @@ _(All are free)_
 This is used for !games, !recents, !bday and !players
 
 ### [Google API](https://console.developers.google.com/apis/library)
-This is used for !yt
+This is used for YouTube link resolving and !yt
 
 _(Make sure to get an API key for YouTube Data API v3)_
 
