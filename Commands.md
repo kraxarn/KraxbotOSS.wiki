@@ -73,3 +73,7 @@ _Options marked with 'Nothing' will be used in future updates._
 _Delays are ignored, but still triggered by mods and admins_
 
 ## Sets
+| Setting | Options | Description |
+| ------  | ------- | ----------- |
+| spam | ban, kick, none | What happens when a user spams in chat |
+| dc | kick, none | Nothing |
