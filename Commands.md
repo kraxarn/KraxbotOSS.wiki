@@ -87,4 +87,4 @@ Rules can be listed with `!rules` and set by mods with `!rule (command)`.
 | ------- | ----------- | ------- |
 | !rule add (rule) | Adds rule | !rule add No dogs allowed |
 | !rule remove (word) | Removes rule which contains the word | !rule remove dog |
-| !rule clear | Removed all rules | |
+| !rule clear | Removes all rules | |
