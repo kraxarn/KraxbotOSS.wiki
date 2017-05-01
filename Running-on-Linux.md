@@ -9,6 +9,7 @@ To run the app, you need to install Mono. Enter this command depending on your L
 | OpenSUSE / SLES | `sudo zypper in mono-complete` |
 | Arch | `sudo pacman -S mono` |
 | Fedora / CentOS | `sudo yum install mono` |
+| macOS | `brew install mono` |
 
 ## Downloading Kraxbot
 Just head over to the [Releases](https://github.com/KraXarN/KraxbotOSS/releases) page and download the latest version for Windows.
