@@ -77,3 +77,14 @@ _Delays are ignored, but still triggered by mods and admins_
 | ------  | ------- | ----------- |
 | spam | ban, kick, none | What happens when a user spams in chat |
 | dc | kick, none | Nothing |
+
+## Rules
+Rules can be listed with `!rules` and set by mods with `!rule (command)`.
+
+!rule is used as such:
+
+| Command | Description | Example |
+| ------- | ----------- | ------- |
+| !rule add (rule) | Adds rule | !rule add No dogs allowed |
+| !rule remove (word) | Removes rule which contains the word | !rule remove dog |
+| !rule clear | Removed all rules | |
