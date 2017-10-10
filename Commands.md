@@ -35,7 +35,7 @@
 | !players (game) | Gets how many players are playing the selected game | !players dota |
 | !players | Gets how many players are playing the game you're currently playing | |
 | !weather (location) | Gets the weather for the selected location | !weather sweden |
-| !convert (values) | Tried to convert selected values | !convert 5 miles to meters |
+| !convert (values) | Tries to convert selected values | !convert 5 miles to meters |
 
 ## Toggles
 | Toggle | Command                  |
