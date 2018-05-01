@@ -9,7 +9,7 @@ Then, click on "Create app" and then scroll down and click on "Create a Bot User
 You can also check "Public Bot" if you want to, but don't check OAuth2.
 
 ## Adding the bot to your server
-From the same page, scroll to the top and copy the "Client ID". Then go to https://discordapp.com/oauth2/authorize?client_id=<CLIENTID>&scope=bot replacing <CLIENTID> with the Client ID you copied earlier. Select the server you want your bot to monitor and hit "Authorize".
+From the same page, scroll to the top and copy the "Client ID". Then go to `https://discordapp.com/oauth2/authorize?client_id=<CLIENTID>&scope=bot` replacing `<CLIENTID>` with the Client ID you copied earlier. Select the server you want your bot to monitor and hit "Authorize".
 
 ## Setting up KraxbotOSS
 Almost done! Go back to the app page and copy your "Token" from the bot section. Now open up KraxbotOSS and go to Settings > Discord. Enable Discord support if you haven't already and paste the token into "Bot Token". It's alsoa  good idea to set the Steam chatroom to send the messages to while we're here.
